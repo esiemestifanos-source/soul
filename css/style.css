@@ -1,0 +1,1966 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px
+}
+
+.logo img {
+  height: 45px;
+  border-radius: 6px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(#111,#000);
+}
+
+.title {
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* PRODUCTS GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* BUTTONS */
+button {
+  background: white;
+  color: black;
+  padding: 10px 14px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 6px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* PRODUCT PAGE */
+.product-page {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  padding: 80px;
+  flex-wrap: wrap;
+}
+
+.product-page img {
+  width: 300px;
+}
+
+/* CART */
+.cart-list {
+  padding: 30px;
+}
+
+.checkout-btn {
+  margin: 30px;
+  font-size: 16px;
+}
+/* =========================
+   MODERN CART DESIGN
+========================= */
+
+.cart-wrapper {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+/* item card */
+.cart-modern {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #181818;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* left side */
+.cart-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.cart-left img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.cart-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.cart-price {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* qty buttons */
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* summary */
+.cart-summary {
+  margin-top: 40px;
+  background: #141414;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: right;
+}
+
+.checkout-btn {
+  background: white;
+  color: black;
+  padding: 14px 26px;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+/* empty */
+.empty-cart {
+  text-align: center;
+  opacity: 0.5;
+  margin-top: 60px;
+}
+/* ==============================
+   CLEAN MINIMAL CART (NEW)
+============================== */
+
+.cart-container {
+  max-width: 750px;
+  margin: 70px auto;
+  padding: 20px;
+}
+
+.cart-title {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* item list */
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* each item card */
+.cart-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #181818;
+  padding: 14px 18px;
+  border-radius: 12px;
+}
+
+/* left */
+.cart-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-info img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.cart-name {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.cart-price-small {
+  opacity: 0.6;
+  font-size: 13px;
+}
+
+/* quantity */
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-controls button {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: white;
+}
+
+/* right price */
+.item-total {
+  font-weight: bold;
+  width: 60px;
+  text-align: right;
+}
+
+/* footer */
+.cart-footer {
+  margin-top: 35px;
+  text-align: right;
+}
+
+.total-line {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.checkout-btn {
+  background: white;
+  color: black;
+  padding: 12px 26px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+/* =========================
+   2026 PREMIUM NAVBAR
+========================= */
+
+.navbar {
+  position: sticky;
+  top: 16px;
+
+  width: 92%;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 26px;
+
+  border-radius: 18px;
+
+  background: rgba(20,20,20,.75);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,.06);
+
+  box-shadow:
+    0 8px 30px rgba(0,0,0,.45);
+
+  transition: .35s ease;
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+}
+
+.brand-logo{
+  width:70px;
+  height:70px;
+  border-radius:10px;
+
+  transition: transform .4s ease;
+}
+
+/* cool hover spin */
+.brand:hover .brand-logo{
+  transform: rotate(12deg) scale(1.08);
+}
+
+.brand-text{
+  font-size:58px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  color:white;
+}
+
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav{
+  display:flex;
+  gap:30px;
+}
+
+.nav-link{
+  position:relative;
+
+  color:white;
+  text-decoration:none;
+  font-weight:700;
+  opacity:.8;
+
+  transition:.25s;
+}
+
+/* glow hover */
+.nav-link:hover{
+  opacity:1;
+  text-shadow:0 0 8px rgba(255,255,255,.35);
+}
+
+
+/* animated underline */
+.nav-link::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+
+  width:0%;
+  height:2px;
+
+  background:white;
+
+  transition:.3s;
+}
+
+.nav-link:hover::after{
+  width:100%;
+}
+
+
+/* =========================
+   CART BADGE
+==================
+/* =====================================
+   NAVBAR POLISH (KEEP YOUR SIZES)
+===================================== */
+
+/* better spacing + breathing room */
+.navbar{
+  gap: 40px;
+  padding: 20px 50px;
+}
+
+/* align brand nicely */
+.brand{
+  flex-shrink: 0;
+}
+
+/* make links feel balanced */
+.nav{
+  display:flex;
+  align-items:center;
+  gap: 40px;
+}
+
+/* nicer hover feel */
+.nav-link{
+  padding: 8px 6px;
+  border-radius: 8px;
+}
+
+.nav-link:hover{
+  background: rgba(255,255,255,.06);
+}
+
+
+
+/* =====================================
+   RESPONSIVE WITHOUT SHRINKING SIZES
+===================================== */
+
+@media (max-width: 1100px){
+
+  /* allow wrapping instead of squish */
+  .navbar{
+    flex-wrap: wrap;
+    row-gap: 16px;
+  }
+
+  .nav{
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+
+/* PHONE LAYOUT */
+@media (max-width: 768px){
+
+  .navbar{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 22px 18px;
+    gap: 18px;
+  }
+
+  /* keep big logo but center it */
+  .brand{
+    justify-content: center;
+  }
+
+  /* nav becomes centered row */
+  .nav{
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+  }
+
+  /* bigger tap targets for fingers */
+  .nav-link{
+    padding: 12px 16px;
+    font-size: 18px;
+  }
+
+  .cart-btn{
+    padding: 12px 18px;
+  }
+}
+/* =========================================
+   📱 2026 MOBILE-FIRST PREMIUM UPGRADE
+   put at very bottom of CSS
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* =====================
+     GLOBAL
+  ===================== */
+  body{
+    font-size: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,h2,h3{
+    line-height: 1.2;
+  }
+
+
+  /* =====================
+     NAVBAR → APP STYLE
+  ===================== */
+  .navbar{
+    position: fixed;
+    top: 10px;
+    left: 0;
+    right: 0;
+
+    width: 95%;
+    margin: auto;
+
+    padding: 14px 18px;
+    border-radius: 16px;
+
+    flex-direction: row;
+    justify-content: space-between;
+
+    backdrop-filter: blur(20px);
+  }
+
+  .brand-logo{
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-text{
+    font-size: 20px;
+  }
+
+  .nav{
+    gap: 18px;
+  }
+
+  .nav-link{
+    font-size: 15px;
+    padding: 10px 12px;
+  }
+
+
+  /* push content below fixed navbar */
+  .hero,
+  .grid,
+  .product-page,
+  .cart-container{
+    margin-top: 90px;
+  }
+
+
+  /* =====================
+     HERO
+  ===================== */
+  .hero{
+    padding: 60px 20px;
+  }
+
+
+  /* =====================
+     PRODUCTS → 1 COLUMN
+  ===================== */
+  .grid{
+    grid-template-columns: 1fr;
+    padding: 18px;
+    gap: 18px;
+  }
+
+  .card{
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .card img{
+    height: 180px;
+  }
+
+  .card button{
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+  }
+
+
+  /* =====================
+     PRODUCT PAGE STACKED
+  ===================== */
+  .product-page{
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .product-page img{
+    width: 85%;
+    max-width: 280px;
+    margin: auto;
+  }
+
+  .product-page button{
+    width: 100%;
+    padding: 16px;
+    font-size: 17px;
+  }
+
+
+  /* =====================
+     CART → APP STYLE LIST
+  ===================== */
+  .cart-container{
+    padding: 16px;
+  }
+
+  .cart-card{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .cart-info{
+    width: 100%;
+  }
+
+  .qty-controls{
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .qty-controls button{
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .item-total{
+    align-self: flex-end;
+    font-size: 16px;
+  }
+
+
+  /* =====================
+     STICKY CHECKOUT BAR
+  ===================== */
+  .cart-footer{
+    position: sticky;
+    bottom: 0;
+
+    background: rgba(20,20,20,.95);
+    backdrop-filter: blur(12px);
+
+    padding: 16px;
+    border-top: 1px solid #222;
+
+    margin-top: 25px;
+  }
+
+  .checkout-btn{
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+
+
+  /* =====================
+     BUTTONS = BIG TOUCH
+  ===================== */
+  button{
+    min-height: 44px; /* Apple recommended */
+  }
+
+}
+/* =========================================
+   🚀 2026 FUTURISTIC PREMIUM UPGRADE
+========================================= */
+
+
+/* ========= GLOBAL SCALE FIX ========= */
+/* makes everything larger automatically on phones */
+@media (max-width:768px){
+  html{
+    font-size:18px;
+  }
+}
+
+
+/* ========= SMOOTH FEEL ========= */
+*{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:
+    radial-gradient(circle at 20% 10%, #1a1a1a 0%, #0f0f0f 60%);
+}
+
+
+/* =====================================
+   ✨ FLOATING GLASS NAVBAR
+===================================== */
+
+.navbar{
+  position:sticky;
+  top:12px;
+
+  backdrop-filter: blur(20px);
+  background: rgba(20,20,20,.65);
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.6);
+
+  animation: navFloat .6s ease;
+}
+
+@keyframes navFloat{
+  from{transform:translateY(-20px); opacity:0}
+  to{transform:none; opacity:1}
+}
+
+
+/* =====================================
+   🔥 HERO GLOW
+===================================== */
+
+.hero{
+  padding:120px 20px;
+
+  background:
+    radial-gradient(circle at center,
+      #181818 0%,
+      #0f0f0f 70%);
+
+  animation: fadeUp 1s ease;
+}
+
+.hero h1{
+  font-size:42px;
+  letter-spacing:1px;
+
+  text-shadow:
+    0 0 20px rgba(255,255,255,.15);
+}
+
+
+/* =====================================
+   🧊 3D PRODUCT CARDS
+===================================== */
+
+.card{
+  border-radius:18px;
+
+  background:
+    linear-gradient(145deg,#1c1c1c,#121212);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.55);
+
+  transform-style: preserve-3d;
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+
+  animation: fadeUp .6s ease both;
+}
+
+/* stagger animation */
+.card:nth-child(2){animation-delay:.08s}
+.card:nth-child(3){animation-delay:.16s}
+.card:nth-child(4){animation-delay:.24s}
+
+.card:hover{
+  transform:
+    translateY(-10px)
+    rotateX(6deg)
+    rotateY(-6deg)
+    scale(1.03);
+
+  box-shadow:
+    0 25px 60px rgba(0,0,0,.75);
+}
+
+/* image pop */
+.card img{
+  transition: transform .4s ease;
+}
+
+.card:hover img{
+  transform: scale(1.07) translateZ(20px);
+}
+
+
+/* =====================================
+   ✨ GLOW BUTTONS
+===================================== */
+
+button{
+  font-weight:600;
+  border-radius:10px;
+
+  background:white;
+  color:black;
+
+  transition:.25s;
+}
+
+button:hover{
+  transform: translateY(-2px);
+  box-shadow:0 6px 18px rgba(255,255,255,.25);
+}
+
+
+/* =====================================
+   📱 MOBILE = BIG + APP STYLE
+===================================== */
+
+@media (max-width:768px){
+
+  /* ONE COLUMN */
+  .grid{
+    grid-template-columns: 1fr;
+    padding:20px;
+  }
+
+  /* bigger cards */
+  .card{
+    padding:22px;
+  }
+
+  .card img{
+    height:200px;
+  }
+
+  /* bigger tap buttons */
+  button{
+    width:100%;
+    padding:16px;
+    font-size:16px;
+  }
+
+  /* hero bigger */
+  .hero{
+    padding:90px 20px;
+  }
+
+  .hero h1{
+    font-size:26px;
+  }
+}
+
+
+/* =====================================
+   🔥 CART APP STYLE
+===================================== */
+
+.cart-card{
+  backdrop-filter: blur(14px);
+  background: rgba(25,25,25,.8);
+
+  border-radius:16px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.5);
+
+  transition:.25s;
+}
+
+.cart-card:hover{
+  transform: translateY(-4px);
+}
+
+
+/* sticky checkout like real apps */
+.cart-footer{
+  position: sticky;
+  bottom: 0;
+
+  background: rgba(15,15,15,.95);
+  backdrop-filter: blur(10px);
+
+  padding:18px;
+}
+
+
+/* =====================================
+   ✨ ANIMATIONS
+===================================== */
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform: translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+/* ======================================================
+   🚀 ULTRA FUTURISTIC 2026 VISUAL ENGINE
+   (drop-in magic)
+====================================================== */
+
+
+/* ===============================
+   🌌 LIVE ANIMATED BACKGROUND
+=============================== */
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+
+  background:
+    radial-gradient(circle at 20% 30%, #1c1c1c 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, #1a1a1a 0%, transparent 45%);
+
+  animation: bgMove 18s linear infinite alternate;
+
+  z-index:-2;
+}
+
+@keyframes bgMove{
+  from{ transform: translateY(-30px) }
+  to{ transform: translateY(30px) }
+}
+
+
+/* ===============================
+   ✨ GLASS UI EVERYWHERE
+=============================== */
+
+.card,
+.navbar,
+.cart-card,
+.cart-footer{
+  backdrop-filter: blur(18px);
+  background: rgba(20,20,20,.65);
+  border: 1px solid rgba(255,255,255,.05);
+}
+
+
+/* ===============================
+   🔥 SOFT GLOW TEXT
+=============================== */
+
+h1,h2,h3{
+  text-shadow: 0 0 20px rgba(255,255,255,.12);
+}
+
+
+/* ===============================
+   💎 FLOATING CARDS DEPTH
+=============================== */
+
+.card{
+  transform-style: preserve-3d;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover{
+  transform: translateY(-12px) scale(1.04);
+  box-shadow:
+    0 25px 70px rgba(0,0,0,.7);
+}
+
+
+/* ===============================
+   🚀 BUTTON GLOW
+=============================== */
+
+button{
+  position:relative;
+  overflow:hidden;
+}
+
+button::after{
+  content:"";
+  position:absolute;
+  inset:-40%;
+  background: radial-gradient(circle, rgba(255,255,255,.35), transparent 60%);
+  opacity:0;
+  transition:.4s;
+}
+
+button:hover::after{
+  opacity:1;
+}
+
+
+/* ===============================
+   ✨ SCROLL REVEAL BASE
+=============================== */
+
+.reveal{
+  opacity:0;
+  transform: translateY(40px);
+  transition: .8s cubic-bezier(.2,.8,.2,1);
+}
+
+.reveal.show{
+  opacity:1;
+  transform:none;
+}
+
+
+/* ===============================
+   🌠 PARTICLE CANVAS
+=============================== */
+
+#particles{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+}
+
+
+/* ===============================
+   📱 MOBILE BIGGER + PREMIUM
+=============================== */
+
+@media (max-width:768px){
+
+  .grid{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+
+  .card{
+    padding:22px;
+    border-radius:20px;
+  }
+
+  button{
+    padding:16px;
+    font-size:16px;
+  }
+
+}
+/* ======================================================
+   🔥 GEARSOUlS PREMIUM DESIGN SYSTEM (GLOBAL UPGRADE)
+   makes ENTIRE website smooth + luxury + glass
+====================================================== */
+
+
+/* ===============================
+   🌌 LIVE PREMIUM BACKGROUND
+=============================== */
+
+body{
+  background:#0f0f0f;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+
+  background:
+    radial-gradient(circle at 15% 20%, #1c1c1c 0%, transparent 40%),
+    radial-gradient(circle at 85% 80%, #1a1a1a 0%, transparent 45%);
+
+  animation:bgFloat 20s ease-in-out infinite alternate;
+}
+
+@keyframes bgFloat{
+  from{ transform:translateY(-30px); }
+  to{ transform:translateY(30px); }
+}
+
+
+/* ===============================
+   ✨ GLASS STYLE BASE
+=============================== */
+
+.card,
+.navbar,
+.cart-card,
+.account-card,
+.form-box{
+  backdrop-filter: blur(18px);
+  background: rgba(22,22,22,.65);
+  border:1px solid rgba(255,255,255,.06);
+  box-shadow: 0 15px 45px rgba(0,0,0,.6);
+}
+
+
+/* ===============================
+   💎 PREMIUM CARDS (ALL PAGES)
+=============================== */
+
+.card,
+.account-card{
+  border-radius:20px;
+  padding:24px;
+
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+.card:hover,
+.account-card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 30px 70px rgba(0,0,0,.75);
+}
+
+
+/* ===============================
+   ✨ SMOOTH BUTTONS
+=============================== */
+
+button{
+  border-radius:12px;
+  font-weight:600;
+  letter-spacing:.4px;
+
+  background:white;
+  color:black;
+
+  transition:.25s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(255,255,255,.25);
+}
+
+
+/* ===============================
+   🧊 INPUTS / FORMS (ACCOUNT PAGE)
+=============================== */
+
+input,
+select{
+  width:100%;
+  padding:14px 16px;
+
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.08);
+
+  background: rgba(30,30,30,.8);
+  color:white;
+
+  outline:none;
+  font-size:15px;
+
+  transition:.25s;
+}
+
+input:focus{
+  border-color:white;
+  box-shadow:0 0 12px rgba(255,255,255,.15);
+}
+
+
+/* ===============================
+   🔥 TEXT GLOW
+=============================== */
+
+h1,h2,h3{
+  text-shadow:0 0 18px rgba(255,255,255,.12);
+}
+
+
+/* ===============================
+   ✨ SCROLL REVEAL ANIMATION
+=============================== */
+
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.reveal.show{
+  opacity:1;
+  transform:none;
+}
+
+
+/* ===============================
+   📱 MOBILE = APP STYLE
+=============================== */
+
+@media (max-width:768px){
+
+  html{
+    font-size:18px;
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+
+  .account-card,
+  .card{
+    padding:22px;
+    border-radius:20px;
+  }
+
+  button{
+    width:100%;
+    padding:16px;
+  }
+}
+/* ======================================================
+   🔐 ACCOUNT PAGE — FUTURISTIC PREMIUM DESIGN
+====================================================== */
+
+.account-body{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+
+/* center layout */
+.account-page{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:60px 20px;
+}
+
+
+/* ===============================
+   GLASS CARD
+=============================== */
+
+.account-card{
+  width:100%;
+  max-width:420px;
+
+  padding:40px;
+
+  border-radius:22px;
+
+  backdrop-filter: blur(22px);
+  background: rgba(20,20,20,.65);
+
+  border:1px solid rgba(255,255,255,.06);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.6);
+
+  animation: fadeUp .7s ease;
+
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+}
+
+
+/* title */
+.account-title{
+  font-size:28px;
+  text-align:center;
+  letter-spacing:1px;
+}
+
+
+/* status text */
+.user-status{
+  text-align:center;
+  opacity:.65;
+  font-size:14px;
+}
+
+
+/* ===============================
+   INPUTS
+=============================== */
+
+.account-fields{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.account-fields input{
+  padding:14px 16px;
+
+  border-radius:12px;
+
+  background: rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.08);
+
+  color:white;
+  font-size:14px;
+
+  outline:none;
+
+  transition:.25s;
+}
+
+.account-fields input:focus{
+  border-color:white;
+  background: rgba(255,255,255,.09);
+}
+
+
+/* ===============================
+   BUTTONS
+=============================== */
+
+.account-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.account-actions button{
+  width:100%;
+  padding:14px;
+  border-radius:12px;
+  font-weight:600;
+}
+
+
+/* primary */
+.primary-btn{
+  background:white;
+  color:black;
+}
+
+/* logout */
+.danger-btn{
+  background:#ff3b3b;
+  color:white;
+}
+
+
+/* ===============================
+   MOBILE APP STYLE
+=============================== */
+
+@media (max-width:768px){
+
+  .account-card{
+    padding:28px;
+  }
+
+  .account-title{
+    font-size:22px;
+  }
+
+  .account-actions button{
+    padding:16px;
+    font-size:15px;
+  }
+
+}
+/* ================= EMPTY CART ================= */
+
+.empty-cart {
+  text-align: center;
+  margin-top: 60px;
+  opacity: 0.9;
+  font-size: 18px;
+  color: #aaa;
+}
+
+/* make it look like a real button */
+.shop-link {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 28px;
+
+  background: linear-gradient(135deg, #00ffe7, #00bfff);
+  color: #000;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-radius: 14px;
+  transition: 0.25s ease;
+  box-shadow: 0 0 15px rgba(0,255,231,0.35);
+}
+
+/* hover animation */
+.shop-link:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 25px rgba(0,255,231,0.7);
+}
+
+/* mobile full width */
+@media (max-width: 600px) {
+  .shop-link {
+    width: 90%;
+  }
+}
+/* =========================================
+   MODERN AUTH MODAL
+========================================= */
+
+#authModal {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.7);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+/* hide helper */
+.hidden {
+  display: none !important;
+}
+
+
+/* ================= CARD ================= */
+
+.auth-card {
+  position: relative;
+
+  width: 360px;
+  max-width: 95%;
+
+  padding: 40px;
+
+  border-radius: 18px;
+
+  background: #151515;
+
+  box-shadow: 0 0 35px rgba(0,255,255,0.15);
+
+  text-align: center;
+}
+
+
+/* inputs */
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border-radius: 10px;
+  border: 1px solid #222;
+
+  background: #0f0f0f;
+  color: white;
+}
+
+
+/* buttons */
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg,#00ffe7,#00bfff);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 11px;
+  margin-top: 8px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #222;
+  color: white;
+}
+
+
+/* greeting text */
+
+.user-greeting {
+  color: #00ffe7;
+  font-weight: 600;
+}
+/* =========================================
+   🔥 2026 MODERN ACCOUNT PAGE
+========================================= */
+
+.account-body{
+  font-family:'Inter',sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, #141414, #000);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+
+
+/* wrapper */
+.account-wrapper{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+/* ================= CARD ================= */
+
+.auth-card{
+  width:380px;
+  padding:50px 40px;
+
+  border-radius:24px;
+
+  background:rgba(20,20,20,.8);
+  backdrop-filter:blur(16px);
+
+  box-shadow:
+    0 0 60px rgba(0,255,255,.08),
+    0 30px 80px rgba(0,0,0,.7);
+
+  text-align:center;
+
+  animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(40px)}
+  to{opacity:1; transform:none}
+}
+
+
+/* title */
+.auth-card h1{
+  font-family:'Orbitron';
+  margin-bottom:6px;
+}
+
+.subtitle{
+  opacity:.6;
+  margin-bottom:28px;
+}
+
+
+/* inputs */
+.auth-card input{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+
+  border-radius:12px;
+  border:none;
+
+  background:#151515;
+  color:white;
+
+  outline:none;
+  transition:.2s;
+}
+
+.auth-card input:focus{
+  box-shadow:0 0 0 2px #00eaff;
+}
+
+
+
+/* buttons */
+.primary-btn{
+  width:100%;
+  padding:14px;
+  margin-top:16px;
+
+  border:none;
+  border-radius:14px;
+
+  background:linear-gradient(45deg,#00eaff,#00ffa3);
+  font-weight:600;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.primary-btn:hover{
+  transform:scale(1.05);
+}
+
+.ghost-btn{
+  margin-top:10px;
+  background:none;
+  border:1px solid #333;
+  padding:12px;
+  border-radius:12px;
+  color:white;
+  cursor:pointer;
+}
+
+
+
+/* links */
+.links{
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+  margin-top:16px;
+  opacity:.6;
+}
+
+.links span{
+  cursor:pointer;
+}
+
+
+
+/* status text */
+.user-status{
+  margin-top:14px;
+  font-size:14px;
+  opacity:.7;
+}
+
+
+
+/* navbar username */
+.welcome-user{
+  margin-right:16px;
+  color:#00eaff;
+  font-weight:600;
+}
+
+.hidden{
+  display:none;
+}
+/* =====================================================
+   ✨ PREMIUM TEXT HOVER (NO MOVEMENT)
+===================================================== */
+
+
+/* nav links */
+.nav-link{
+  position: relative;
+  color:#aaa;
+  transition:.35s ease;
+}
+
+
+/* smooth glow */
+.nav-link:hover{
+  color:#fff;
+  text-shadow:0 0 12px rgba(255,255,255,.35);
+}
+
+
+/* animated underline */
+.nav-link::after{
+  content:"";
+  position:absolute;
+  bottom:-6px;
+  left:50%;
+  width:0;
+  height:2px;
+  background:linear-gradient(90deg,#00f5ff,#7b61ff);
+  transition:.35s ease;
+  transform:translateX(-50%);
+}
+
+.nav-link:hover::after{
+  width:100%;
+}
+
+
+
+/* buttons */
+button{
+  transition:.3s ease;
+}
+
+
+/* glow only — NO transform */
+button:hover{
+  box-shadow:
+    0 0 20px rgba(123,97,255,.35),
+    0 0 40px rgba(0,245,255,.15);
+}
+
+
+
+/* cards hover — depth only */
+.card{
+  transition:.35s ease;
+}
+
+.card:hover{
+  box-shadow:
+    0 15px 45px rgba(0,0,0,.7),
+    0 0 30px rgba(0,245,255,.08);
+}
+/* =========================
+   SHOPIFY PRODUCT UPGRADES
+========================= */
+
+/* grid spacing */
+.shop-section .grid{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+/* product card container */
+.card{
+  padding:30px;
+  border-radius:24px;
+  backdrop-filter: blur(14px);
+  background: rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  transition: all .35s ease;
+}
+
+/* hover float */
+.card:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.5);
+}
+
+/* shopify card */
+.shopify-buy__product{
+  background:#fff !important;
+  border-radius:22px !important;
+  padding:24px !important;
+}
+
+/* title */
+.shopify-buy__title{
+  font-family:'Inter',sans-serif !important;
+  font-weight:600 !important;
+  font-size:20px !important;
+}
+
+/* price */
+.shopify-buy__price{
+  font-size:18px !important;
+  font-weight:bold !important;
+  color:#6d44d5 !important;
+  margin:8px 0 !important;
+}
+
+/* quantity box */
+.shopify-buy__quantity-input{
+  border-radius:12px !important;
+  border:2px solid #eee !important;
+}
+
+/* ADD TO CART BUTTON */
+.shopify-buy__btn{
+  width:100% !important;
+  font-weight:600 !important;
+  letter-spacing:.5px;
+  border-radius:40px !important;
+
+  background: linear-gradient(45deg,#6d44d5,#8f6bff) !important;
+  transition: all .25s ease !important;
+}
+
+/* glow hover */
+.shopify-buy__btn:hover{
+  transform:scale(1.06);
+  box-shadow:0 0 20px #8f6bff;
+}
+
+/* success state */
+.shopify-buy__btn.added{
+  background:#22c55e !important;
+  box-shadow:0 0 18px #22c55e;
+}
+
+/* cart drawer */
+.shopify-buy__cart{
+  background:#0f0f0f !important;
+  color:#fff !important;
+  backdrop-filter:blur(12px);
+}
+
+/* cart text */
+.shopify-buy__cart *{
+  color:#fff !important;
+}
+
+/* mobile */
+@media(max-width:768px){
+  .card{
+    padding:20px;
+  }
+}
+/* =====================================================
+   2026 PREMIUM SHOPIFY UI UPGRADE – GearSouls
+===================================================== */
+
+
+/* ---------- PRODUCT CARD ---------- */
+
+.shopify-buy__product{
+  background: rgba(255,255,255,0.96) !important;
+  border-radius: 28px !important;
+  padding: 28px !important;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55);
+  transition: all .35s ease;
+  overflow: hidden;
+}
+
+.shopify-buy__product:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 40px 120px rgba(0,0,0,.7);
+}
+
+/* product image */
+.shopify-buy__product-img-wrapper{
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+/* title */
+.shopify-buy__title{
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  letter-spacing: .4px;
+  margin-top: 14px !important;
+}
+
+/* price */
+.shopify-buy__price{
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #8f6bff !important;
+  margin: 8px 0 14px 0 !important;
+}
+
+/* quantity box */
+.shopify-buy__quantity-input{
+  border-radius: 14px !important;
+  border: 2px solid #eee !important;
+  font-weight: 600;
+  height: 42px;
+}
+
+/* ---------- ADD TO CART BUTTON ---------- */
+
+.shopify-buy__btn{
+  width: 100% !important;
+  border-radius: 60px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px;
+
+  background: linear-gradient(135deg,#6d44d5,#8f6bff) !important;
+
+  transition: .25s ease !important;
+}
+
+/* glow hover */
+.shopify-buy__btn:hover{
+  transform: scale(1.06);
+  box-shadow: 0 0 28px #8f6bff;
+}
+
+/* success state */
+.shopify-buy__btn.added{
+  background: #22c55e !important;
+  box-shadow: 0 0 22px #22c55e;
+}
+
+
+/* =====================================================
+   CART DRAWER – PREMIUM 2026
+===================================================== */
+
+.shopify-buy__cart{
+
+  background: rgba(10,10,10,.96) !important;
+  backdrop-filter: blur(18px);
+  color: #fff !important;
+
+  animation: cartSlide .35s ease;
+}
+
+/* smooth open */
+@keyframes cartSlide{
+  from{ transform: translateX(100%); }
+  to{ transform: translateX(0); }
+}
+
+/* cart title */
+.shopify-buy__cart-title{
+  font-size: 22px !important;
+  font-weight: 600 !important;
+}
+
+/* line items */
+.shopify-buy__cart-item{
+  padding: 14px 0 !important;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+/* quantity buttons */
+.shopify-buy__quantity-increment,
+.shopify-buy__quantity-decrement{
+  background:#222 !important;
+  border-radius:10px !important;
+}
+
+/* subtotal area */
+.shopify-buy__cart-footer{
+  position: sticky;
+  bottom: 0;
+  background: rgba(0,0,0,.95);
+  padding: 20px;
+  border-top: 1px solid rgba(255,255,255,.1);
+}
+
+/* checkout button */
+.shopify-buy__cart-footer .shopify-buy__btn{
+  font-size: 18px !important;
+  padding: 14px !important;
+  border-radius: 50px !important;
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:768px){
+
+  .shopify-buy__product{
+    padding: 20px !important;
+  }
+
+  .shopify-buy__btn{
+    font-size: 15px !important;
+  }
+
+}
